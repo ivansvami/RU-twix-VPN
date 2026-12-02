@@ -35,7 +35,6 @@
   "ProxySites": [
     "geosite:google-play",
     "geosite:github",
-    "geosite:twitch-ads",
     "geosite:youtube",
     "geosite:telegram",
     "discord-attachments-uploads-prd.storage.googleapis.com",
