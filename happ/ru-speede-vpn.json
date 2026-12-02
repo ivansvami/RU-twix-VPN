@@ -56,16 +56,7 @@
   ],
   "BlockSites": [
     "geosite:block",
-    "geosite:win-spy"
-  ],
-  "BlockIp": [
-    "5.101.40.41",
-    "34.160.111.145",
-    "46.165.199.7",
-    "52.211.36.82",
-    "90.156.232.26",
-    "185.16.148.93",
-    "216.239.32.223",
+    "geosite:win-spy",
     "geosite:category-ads-all",
     "adeventtracker.spotify.com",
     "ads-us.spotify.com",
@@ -102,6 +93,15 @@
     "partneraudiences.spotify.com",
     "heads-ec.spotify.com",
     "video-ak.cdn.spotify.com"
+  ],
+  "BlockIp": [
+    "5.101.40.41",
+    "34.160.111.145",
+    "46.165.199.7",
+    "52.211.36.82",
+    "90.156.232.26",
+    "185.16.148.93",
+    "216.239.32.223"
   ],
   "DomainStrategy": "IPIfNonMatch",
   "FakeDNS": "false",
