@@ -185,7 +185,6 @@
         "rule_set": [
           "site-google-play",
           "site-github",
-          "site-twitch-ads",
           "site-youtube",
           "site-telegram"
         ],
@@ -279,14 +278,6 @@
         "tag": "site-github",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/SpeedeMiner/Geosite-ru-light/release/geosite_GITHUB.srs",
-        "download_detour": "PROXY",
-        "update_interval": "1d"
-      },
-      {
-        "type": "remote",
-        "tag": "site-twitch-ads",
-        "format": "binary",
-        "url": "https://raw.githubusercontent.com/SpeedeMiner/Geosite-ru-light/release/geosite_TWITCH-ADS.srs",
         "download_detour": "PROXY",
         "update_interval": "1d"
       },
