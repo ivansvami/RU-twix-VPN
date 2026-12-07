@@ -10,9 +10,9 @@
 Если GitHub не открывает ссылку, скопируйте её из [happ-routing-link.txt](happ/happ-routing-link.txt) и откройте на устройстве с Happ.
 <!-- END_HAPP_LINK -->
 
-Скачать файл по прямой ссылке: [happ-routing-link.txt (jsDelivr)](https://cdn.jsdelivr.net/gh/SpeedeMiner/RU-Speede-VPN@main/happ/happ-routing-link.txt).
+Скачать файл по прямой ссылке: [happ-routing-link.txt (jsDelivr)](https://cdn.jsdelivr.net/gh/ivansvami/RU-twix-VPN@main/happ/happ-routing-link.txt).
 
-Профиль JSON — [GitHub Raw](https://raw.githubusercontent.com/SpeedeMiner/RU-Speede-VPN/main/happ/ru-speede-vpn.json) · [jsDelivr](https://cdn.jsdelivr.net/gh/SpeedeMiner/RU-Speede-VPN@main/happ/ru-speede-vpn.json). Для самой свежей версии используйте GitHub Raw: jsDelivr может отдавать кэш. После импорта выберите своё уже добавленное подключение в Happ.
+Профиль JSON — [GitHub Raw](https://raw.githubusercontent.com/ivansvami/RU-twix-VPN/main/happ/ru-speede-vpn.json) · [jsDelivr](https://cdn.jsdelivr.net/gh/ivansvami/RU-twix-VPN@main/happ/ru-speede-vpn.json). Для самой свежей версии используйте GitHub Raw: jsDelivr может отдавать кэш. После импорта выберите своё уже добавленное подключение в Happ.
 
 ## Остальные клиенты
 
@@ -94,12 +94,12 @@ V2RAY_LOCATION_ASSET="$PWD/v2ray-assets" v2ray run -c xray/ru-speede-vpn.json
 
 </details>
 
-[happ-link]: https://raw.githubusercontent.com/SpeedeMiner/RU-Speede-VPN/main/happ/happ-routing-link.txt
-[happ-json]: https://cdn.jsdelivr.net/gh/SpeedeMiner/RU-Speede-VPN@main/happ/ru-speede-vpn.json
-[sing-box-json]: https://cdn.jsdelivr.net/gh/SpeedeMiner/RU-Speede-VPN@main/sing-box/ru-speede-vpn.json
-[xray-json]: https://cdn.jsdelivr.net/gh/SpeedeMiner/RU-Speede-VPN@main/xray/ru-speede-vpn.json
-[mihomo-yaml]: https://cdn.jsdelivr.net/gh/SpeedeMiner/RU-Speede-VPN@main/mihomo/ru-speede-vpn.yaml
-[mihomo-rules]: https://cdn.jsdelivr.net/gh/SpeedeMiner/RU-Speede-VPN@main/mihomo/rules-only.yaml
+[happ-link]: https://raw.githubusercontent.com/ivansvami/RU-twix-VPN/main/happ/happ-routing-link.txt
+[happ-json]: https://cdn.jsdelivr.net/gh/ivansvami/RU-twix-VPN@main/happ/ru-speede-vpn.json
+[sing-box-json]: https://cdn.jsdelivr.net/gh/ivansvami/RU-twix-VPN@main/sing-box/ru-speede-vpn.json
+[xray-json]: https://cdn.jsdelivr.net/gh/ivansvami/RU-twix-VPN@main/xray/ru-speede-vpn.json
+[mihomo-yaml]: https://cdn.jsdelivr.net/gh/ivansvami/RU-twix-VPN@main/mihomo/ru-speede-vpn.yaml
+[mihomo-rules]: https://cdn.jsdelivr.net/gh/ivansvami/RU-twix-VPN@main/mihomo/rules-only.yaml
 [geosite-release]: https://github.com/SpeedeMiner/Geosite-ru-light/tree/release
 [geoip-cdn]: https://github.com/SpeedeMiner/Geoip-ru-server/tree/cdn
 [geosite-dat]: https://cdn.jsdelivr.net/gh/SpeedeMiner/Geosite-ru-light@release/geosite_RU.dat
