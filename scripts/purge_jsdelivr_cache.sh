@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-base='/gh/SpeedeMiner/RU-Speede-VPN@main'
+base='/gh/ivansvami/RU-twix-VPN@main'
 body=$(mktemp)
 trap 'rm -f "$body"' EXIT
 result=0
