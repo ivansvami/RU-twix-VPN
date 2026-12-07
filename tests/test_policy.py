@@ -99,11 +99,11 @@ def test_sing_box_order_and_rule_set_downloads():
     assert route["auto_detect_interface"] is True
     assert route["default_domain_resolver"] == "dns-direct"
     rule_sets = route["rule_set"]
-    assert len(rule_sets) == len(expected_tags)
     expected_tags = {
         *sing_site_tags("Block"), *sing_site_tags("Proxy"), *sing_site_tags("Direct"),
         "ip-private", "ip-ru",
     }
+    assert len(rule_sets) == len(expected_tags)
     assert {item["tag"] for item in rule_sets} == expected_tags
     for item in rule_sets:
         assert (item["type"], item["format"], item["download_detour"], item["update_interval"]) == (
