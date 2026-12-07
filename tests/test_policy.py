@@ -99,7 +99,7 @@ def test_sing_box_order_and_rule_set_downloads():
     assert route["auto_detect_interface"] is True
     assert route["default_domain_resolver"] == "dns-direct"
     rule_sets = route["rule_set"]
-    assert len(rule_sets) == 19
+    assert len(rule_sets) == len(expected_tags)
     expected_tags = {
         *sing_site_tags("Block"), *sing_site_tags("Proxy"), *sing_site_tags("Direct"),
         "ip-private", "ip-ru",
