@@ -33,7 +33,7 @@ def test_happ_proxy_domains_are_not_removed():
 def project(tmp_path, monkeypatch):
     (tmp_path / happ.TEMPLATE.parent).mkdir()
     template = (happ.ROOT / happ.TEMPLATE).read_text(encoding="utf-8")
-    template = template.replace('"RU-Speede-VPN"', '"RU — профиль"')
+    template = template.replace('"RU-twix-VPN"', '"RU — профиль"')
     (tmp_path / happ.TEMPLATE).write_text(template, encoding="utf-8")
     (tmp_path / happ.README).write_text(
         f"# Test\n\n{happ.BEGIN}\nold block\n{happ.END}\n\nKeep this.\n", encoding="utf-8"
