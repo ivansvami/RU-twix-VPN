@@ -26,6 +26,8 @@
     "geosite:steam",
     "geosite:twitch",
     "geosite:pinterest",
+    "domain:dreamfaceapp.com",
+    "geosite:reddit",
     "geosite:faceit"
   ],
   "DirectIp": [
