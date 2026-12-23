@@ -28,9 +28,9 @@
     "geosite:pinterest",
     "dreamfaceapp.com",
     "reddit.com",
-    "holst.so",
-    "app.holst.so",
-    "elp.holst.so",
+    "domain:holst.so",
+    "domain:app.holst.so",
+    "domain:help.holst.so",
     "geosite:faceit"
   ],
   "DirectIp": [
